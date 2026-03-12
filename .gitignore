@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.manifest
+*.spec
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Model binaries (optional — uncomment to exclude large model files from Git)
+# artefacts/models/*.pkl
+
+# Data — keep raw and processed CSVs tracked, exclude large or sensitive files
+# Uncomment below if dataset is sensitive or very large:
+# data/raw/
+# data/processed/
+
+# Reports — exclude auto-generated PDFs if regenerated on build
+# reports/*.pdf
+
+# Logs
+*.log
+logs/
+
+# Coverage
+.coverage
+htmlcov/
+
+# pytest
+.pytest_cache/

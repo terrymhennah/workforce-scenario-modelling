@@ -1,0 +1,91 @@
+Year,Job Family,Location,Total_Demand,Total_Supply,Total_Adjusted_Supply,Total_Gap,Total_Attrition_Adjusted_Gap
+2024,Data Science,Bristol,382,390,338.4,-8,43.6
+2024,Data Science,Edinburgh,688,515,464.1,173,223.9
+2024,Data Science,Leeds,212,219,188.5,-7,23.5
+2024,Engineering,Bristol,470,542,474.1,-72,-4.1
+2024,Engineering,Edinburgh,647,618,551.8,29,95.2
+2024,Engineering,Leeds,437,335,292.6,102,144.4
+2024,Finance,Bristol,919,872,748.9,47,170.1
+2024,Finance,Edinburgh,358,149,129.1,209,228.9
+2024,Finance,Leeds,519,474,408.6,45,110.4
+2024,HR,Bristol,544,722,633.9,-178,-89.8
+2024,HR,Edinburgh,395,348,295.0,47,100.0
+2024,HR,Leeds,857,824,725.2,33,131.8
+2024,Marketing,Bristol,955,768,665.7,187,289.3
+2024,Marketing,Edinburgh,422,341,307.3,81,114.7
+2024,Marketing,Leeds,721,920,801.4,-199,-80.3
+2024,Operations,Bristol,906,678,592.2,228,313.9
+2024,Operations,Edinburgh,440,311,261.7,129,178.4
+2024,Operations,Leeds,470,487,432.7,-17,37.3
+2025,Data Science,Bristol,615,945,811.6,-330,-196.6
+2025,Data Science,Edinburgh,745,804,702.5,-59,42.5
+2025,Data Science,Leeds,910,703,625.7,207,284.3
+2025,Engineering,Bristol,333,329,285.1,4,47.9
+2025,Engineering,Edinburgh,702,822,730.0,-120,-28.0
+2025,Engineering,Leeds,607,521,475.1,86,131.9
+2025,Finance,Bristol,833,876,778.8,-43,54.2
+2025,Finance,Edinburgh,430,274,239.8,156,190.2
+2025,Finance,Leeds,349,274,241.4,75,107.5
+2025,HR,Bristol,1007,656,573.1,351,433.9
+2025,HR,Edinburgh,318,253,223.4,65,94.6
+2025,HR,Leeds,849,753,648.7,96,200.3
+2025,Marketing,Bristol,758,819,700.2,-61,57.8
+2025,Marketing,Edinburgh,551,614,550.8,-63,0.3
+2025,Marketing,Leeds,722,1026,900.5,-304,-178.5
+2025,Operations,Bristol,655,496,430.5,159,224.5
+2025,Operations,Edinburgh,743,670,574.5,73,168.5
+2025,Operations,Leeds,636,495,435.9,141,200.1
+2026,Data Science,Bristol,704,794,687.2,-90,16.9
+2026,Data Science,Edinburgh,166,226,197.9,-60,-31.9
+2026,Data Science,Leeds,427,280,243.3,147,183.7
+2026,Engineering,Bristol,607,559,506.5,48,100.5
+2026,Engineering,Edinburgh,928,821,718.0,107,210.0
+2026,Engineering,Leeds,640,528,456.3,112,183.8
+2026,Finance,Bristol,388,323,282.0,65,106.0
+2026,Finance,Edinburgh,186,225,200.0,-39,-14.0
+2026,Finance,Leeds,612,501,450.3,111,161.7
+2026,HR,Bristol,361,225,195.4,136,165.6
+2026,HR,Edinburgh,455,150,128.8,305,326.2
+2026,HR,Leeds,605,779,678.3,-174,-73.3
+2026,Marketing,Bristol,351,445,397.3,-94,-46.3
+2026,Marketing,Edinburgh,581,447,391.6,134,189.4
+2026,Marketing,Leeds,755,814,701.8,-59,53.3
+2026,Operations,Bristol,746,1035,918.1,-289,-172.0
+2026,Operations,Edinburgh,523,689,596.4,-166,-73.4
+2026,Operations,Leeds,544,347,301.9,197,242.1
+2027,Data Science,Bristol,488,624,568.2,-136,-80.2
+2027,Data Science,Edinburgh,597,851,742.5,-254,-145.5
+2027,Data Science,Leeds,626,738,664.2,-112,-38.2
+2027,Engineering,Bristol,478,529,461.0,-51,17.0
+2027,Engineering,Edinburgh,813,788,697.0,25,116.0
+2027,Engineering,Leeds,584,588,512.2,-4,71.8
+2027,Finance,Bristol,768,772,668.0,-4,100.0
+2027,Finance,Edinburgh,1033,595,515.7,438,517.3
+2027,Finance,Leeds,669,678,593.0,-9,76.0
+2027,HR,Bristol,911,899,802.0,12,109.0
+2027,HR,Edinburgh,553,493,435.0,60,117.9
+2027,HR,Leeds,607,558,484.4,49,122.6
+2027,Marketing,Bristol,742,523,451.9,219,290.1
+2027,Marketing,Edinburgh,639,648,569.3,-9,69.7
+2027,Marketing,Leeds,916,754,661.1,162,254.9
+2027,Operations,Bristol,282,244,206.1,38,75.9
+2027,Operations,Edinburgh,157,183,157.0,-26,0.0
+2027,Operations,Leeds,369,148,130.1,221,238.9
+2028,Data Science,Bristol,789,693,611.6,96,177.4
+2028,Data Science,Edinburgh,686,631,552.8,55,133.2
+2028,Data Science,Leeds,696,645,558.1,51,138.0
+2028,Engineering,Bristol,582,431,381.4,151,200.6
+2028,Engineering,Edinburgh,595,676,592.8,-81,2.2
+2028,Engineering,Leeds,748,532,468.7,216,279.3
+2028,Finance,Bristol,877,680,597.8,197,279.2
+2028,Finance,Edinburgh,368,374,324.1,-6,43.9
+2028,Finance,Leeds,528,315,267.3,213,260.7
+2028,HR,Bristol,834,854,755.8,-20,78.2
+2028,HR,Edinburgh,723,550,492.4,173,230.6
+2028,HR,Leeds,898,804,703.7,94,194.4
+2028,Marketing,Bristol,803,575,519.4,228,283.6
+2028,Marketing,Edinburgh,442,238,205.1,204,236.9
+2028,Marketing,Leeds,445,523,454.4,-78,-9.4
+2028,Operations,Bristol,297,491,428.5,-194,-131.5
+2028,Operations,Edinburgh,480,372,325.3,108,154.7
+2028,Operations,Leeds,392,400,346.5,-8,45.5

@@ -1,0 +1,1001 @@
+Year,Job Family,Location,Skill,Projected Demand,Projected Supply,Attrition Rate,Workforce Gap,Adjusted Supply,Attrition-Adjusted Gap
+2024,Finance,Bristol,Python,61,60,0.16,1,50.4,10.6
+2027,HR,Edinburgh,SQL,66,54,0.12,12,47.5,18.5
+2028,Engineering,Leeds,Python,53,32,0.14,21,27.5,25.5
+2028,Engineering,Leeds,Communication,64,32,0.18,32,26.2,37.8
+2025,Marketing,Edinburgh,Communication,41,88,0.11,-47,78.3,-37.3
+2024,Operations,Edinburgh,Communication,76,76,0.19,0,61.6,14.4
+2028,Engineering,Leeds,SQL,89,20,0.05,69,19.0,70.0
+2025,Operations,Edinburgh,Project Management,46,68,0.18,-22,55.8,-9.8
+2024,Marketing,Bristol,Project Management,33,17,0.2,16,13.6,19.4
+2026,Operations,Edinburgh,Excel,53,79,0.15,-26,67.1,-14.1
+2027,Finance,Leeds,SQL,84,90,0.1,-6,81.0,3.0
+2025,Finance,Bristol,Cloud Computing,61,57,0.11,4,50.7,10.3
+2027,HR,Bristol,Excel,21,54,0.11,-33,48.1,-27.1
+2028,Marketing,Edinburgh,Python,88,33,0.11,55,29.4,58.6
+2025,Data Science,Leeds,Excel,35,8,0.12,27,7.0,28.0
+2028,HR,Leeds,Project Management,15,31,0.05,-16,29.4,-14.4
+2026,Data Science,Leeds,Excel,87,25,0.19,62,20.2,66.8
+2027,Engineering,Edinburgh,Leadership,100,17,0.12,83,15.0,85.0
+2025,Operations,Leeds,Excel,96,67,0.11,29,59.6,36.4
+2027,HR,Leeds,Project Management,34,17,0.14,17,14.6,19.4
+2028,Marketing,Bristol,SQL,32,83,0.06,-51,78.0,-46.0
+2027,Finance,Edinburgh,Excel,87,31,0.11,56,27.6,59.4
+2026,Operations,Bristol,Excel,40,59,0.19,-19,47.8,-7.8
+2028,Engineering,Leeds,Python,70,19,0.12,51,16.7,53.3
+2027,Data Science,Bristol,Project Management,10,35,0.09,-25,31.8,-21.8
+2025,Operations,Edinburgh,Cloud Computing,60,91,0.19,-31,73.7,-13.7
+2025,Engineering,Leeds,Python,100,45,0.18,55,36.9,63.1
+2025,HR,Edinburgh,Cloud Computing,14,23,0.1,-9,20.7,-6.7
+2026,Marketing,Leeds,Python,66,44,0.18,22,36.1,29.9
+2027,Engineering,Edinburgh,Excel,60,76,0.08,-16,69.9,-9.9
+2025,HR,Leeds,Leadership,60,38,0.17,22,31.5,28.5
+2025,Operations,Leeds,Project Management,92,62,0.11,30,55.2,36.8
+2028,Engineering,Edinburgh,Excel,24,29,0.09,-5,26.4,-2.4
+2024,Marketing,Bristol,SQL,89,20,0.2,69,16.0,73.0
+2025,Operations,Bristol,SQL,92,74,0.17,18,61.4,30.6
+2025,HR,Bristol,Python,80,74,0.2,6,59.2,20.8
+2028,HR,Leeds,Python,23,31,0.07,-8,28.8,-5.8
+2028,HR,Bristol,SQL,48,74,0.11,-26,65.9,-17.9
+2025,Marketing,Edinburgh,Python,73,90,0.12,-17,79.2,-6.2
+2026,HR,Bristol,Leadership,41,86,0.18,-45,70.5,-29.5
+2024,HR,Leeds,Python,82,60,0.12,22,52.8,29.2
+2027,Finance,Leeds,Leadership,91,74,0.1,17,66.6,24.4
+2024,Finance,Bristol,Cloud Computing,22,37,0.14,-15,31.8,-9.8
+2027,Engineering,Edinburgh,Excel,36,27,0.07,9,25.1,10.9
+2024,Engineering,Leeds,Cloud Computing,11,73,0.19,-62,59.1,-48.1
+2025,Finance,Bristol,Project Management,98,18,0.16,80,15.1,82.9
+2024,Marketing,Bristol,SQL,76,63,0.06,13,59.2,16.8
+2025,Data Science,Bristol,Communication,13,61,0.11,-48,54.3,-41.3
+2027,HR,Leeds,Excel,21,87,0.19,-66,70.5,-49.5
+2028,Marketing,Bristol,Cloud Computing,81,14,0.09,67,12.7,68.3
+2028,Engineering,Edinburgh,Python,59,94,0.06,-35,88.4,-29.4
+2028,Marketing,Bristol,Project Management,54,13,0.05,41,12.4,41.6
+2028,Data Science,Edinburgh,Leadership,42,73,0.2,-31,58.4,-16.4
+2025,Engineering,Edinburgh,Python,90,10,0.2,80,8.0,82.0
+2024,HR,Leeds,Leadership,18,65,0.12,-47,57.2,-39.2
+2026,Marketing,Edinburgh,Leadership,26,39,0.16,-13,32.8,-6.8
+2027,Engineering,Edinburgh,Excel,56,70,0.15,-14,59.5,-3.5
+2026,Marketing,Bristol,Leadership,56,60,0.06,-4,56.4,-0.4
+2026,Marketing,Bristol,Python,30,49,0.1,-19,44.1,-14.1
+2025,Marketing,Bristol,Leadership,20,43,0.13,-23,37.4,-17.4
+2027,Marketing,Edinburgh,Python,31,29,0.13,2,25.2,5.8
+2025,Operations,Edinburgh,Communication,28,39,0.12,-11,34.3,-6.3
+2027,Operations,Leeds,Cloud Computing,85,33,0.11,52,29.4,55.6
+2024,Marketing,Edinburgh,Cloud Computing,71,16,0.07,55,14.9,56.1
+2025,Marketing,Leeds,Leadership,40,48,0.19,-8,38.9,1.1
+2027,HR,Bristol,Cloud Computing,43,55,0.09,-12,50.1,-7.1
+2027,Operations,Edinburgh,Leadership,59,5,0.13,54,4.4,54.6
+2027,Engineering,Bristol,Excel,11,34,0.1,-23,30.6,-19.6
+2027,Data Science,Edinburgh,Cloud Computing,20,66,0.09,-46,60.1,-40.1
+2028,Marketing,Edinburgh,Project Management,92,28,0.07,64,26.0,66.0
+2027,Data Science,Leeds,Project Management,52,22,0.08,30,20.2,31.8
+2027,HR,Bristol,Communication,39,91,0.08,-52,83.7,-44.7
+2027,Engineering,Leeds,Python,73,79,0.07,-6,73.5,-0.5
+2028,Finance,Bristol,Cloud Computing,39,56,0.08,-17,51.5,-12.5
+2027,Operations,Leeds,SQL,40,23,0.14,17,19.8,20.2
+2024,Finance,Edinburgh,Cloud Computing,37,9,0.14,28,7.7,29.3
+2028,HR,Leeds,Leadership,57,35,0.07,22,32.6,24.5
+2026,Marketing,Edinburgh,Excel,25,50,0.17,-25,41.5,-16.5
+2028,Data Science,Leeds,Excel,84,89,0.18,-5,73.0,11.0
+2028,Finance,Bristol,Excel,99,29,0.08,70,26.7,72.3
+2027,Finance,Edinburgh,Communication,76,22,0.09,54,20.0,56.0
+2028,Operations,Bristol,Excel,27,75,0.07,-48,69.8,-42.8
+2024,Data Science,Edinburgh,Communication,83,64,0.06,19,60.2,22.8
+2025,Marketing,Leeds,Communication,56,54,0.11,2,48.1,7.9
+2028,Engineering,Bristol,Communication,84,11,0.1,73,9.9,74.1
+2024,Operations,Leeds,Excel,61,30,0.12,31,26.4,34.6
+2026,Operations,Edinburgh,Cloud Computing,61,71,0.07,-10,66.0,-5.0
+2027,HR,Edinburgh,SQL,57,20,0.07,37,18.6,38.4
+2026,Operations,Bristol,Leadership,14,67,0.05,-53,63.6,-49.6
+2024,Marketing,Leeds,Excel,64,91,0.1,-27,81.9,-17.9
+2026,Engineering,Edinburgh,Excel,60,7,0.13,53,6.1,53.9
+2027,Data Science,Leeds,Cloud Computing,72,41,0.08,31,37.7,34.3
+2025,Engineering,Leeds,Excel,21,25,0.13,-4,21.8,-0.8
+2024,Engineering,Edinburgh,SQL,78,54,0.14,24,46.4,31.6
+2028,Finance,Leeds,Project Management,68,24,0.12,44,21.1,46.9
+2025,HR,Leeds,Python,41,5,0.11,36,4.4,36.6
+2028,HR,Leeds,Cloud Computing,53,41,0.11,12,36.5,16.5
+2028,Data Science,Bristol,Project Management,63,58,0.12,5,51.0,12.0
+2024,Marketing,Edinburgh,Project Management,73,69,0.11,4,61.4,11.6
+2028,HR,Leeds,Project Management,50,86,0.1,-36,77.4,-27.4
+2024,HR,Bristol,Leadership,30,90,0.16,-60,75.6,-45.6
+2024,Finance,Leeds,Excel,65,23,0.07,42,21.4,43.6
+2026,HR,Bristol,SQL,89,23,0.17,66,19.1,69.9
+2025,Data Science,Leeds,Cloud Computing,85,69,0.16,16,58.0,27.0
+2026,Finance,Bristol,Communication,24,30,0.17,-6,24.9,-0.9
+2027,Engineering,Leeds,Leadership,96,37,0.12,59,32.6,63.4
+2028,Finance,Leeds,Excel,96,56,0.18,40,45.9,50.1
+2025,Operations,Edinburgh,Leadership,94,61,0.13,33,53.1,40.9
+2024,Operations,Edinburgh,Cloud Computing,39,8,0.09,31,7.3,31.7
+2024,Data Science,Bristol,Python,63,25,0.06,38,23.5,39.5
+2026,Data Science,Bristol,Cloud Computing,99,37,0.1,62,33.3,65.7
+2024,Operations,Bristol,Python,69,13,0.08,56,12.0,57.0
+2027,Finance,Bristol,SQL,18,88,0.16,-70,73.9,-55.9
+2027,Data Science,Edinburgh,SQL,32,18,0.09,14,16.4,15.6
+2028,Data Science,Bristol,Cloud Computing,52,74,0.07,-22,68.8,-16.8
+2027,Marketing,Leeds,Project Management,81,20,0.15,61,17.0,64.0
+2024,Finance,Bristol,Python,59,8,0.05,51,7.6,51.4
+2025,Operations,Bristol,SQL,74,14,0.11,60,12.5,61.5
+2025,HR,Leeds,Excel,56,94,0.13,-38,81.8,-25.8
+2025,HR,Edinburgh,Python,37,11,0.06,26,10.3,26.7
+2024,Marketing,Bristol,Leadership,71,64,0.12,7,56.3,14.7
+2027,Data Science,Leeds,Python,100,84,0.12,16,73.9,26.1
+2025,Finance,Bristol,Project Management,70,29,0.18,41,23.8,46.2
+2026,Engineering,Bristol,Excel,15,78,0.06,-63,73.3,-58.3
+2027,Engineering,Leeds,Excel,43,41,0.1,2,36.9,6.1
+2027,Marketing,Leeds,Python,99,8,0.08,91,7.4,91.6
+2026,Marketing,Leeds,Cloud Computing,81,42,0.07,39,39.1,41.9
+2028,Marketing,Edinburgh,SQL,47,53,0.11,-6,47.2,-0.2
+2026,HR,Edinburgh,Python,72,36,0.11,36,32.0,40.0
+2027,HR,Edinburgh,Leadership,87,73,0.08,14,67.2,19.8
+2025,Operations,Edinburgh,Project Management,30,89,0.06,-59,83.7,-53.7
+2028,Data Science,Bristol,Excel,10,27,0.16,-17,22.7,-12.7
+2028,Marketing,Edinburgh,Leadership,26,5,0.18,21,4.1,21.9
+2025,Marketing,Edinburgh,Cloud Computing,58,65,0.09,-7,59.2,-1.1
+2028,HR,Leeds,Communication,29,34,0.06,-5,32.0,-3.0
+2028,HR,Bristol,Leadership,89,16,0.12,73,14.1,74.9
+2028,Finance,Bristol,Cloud Computing,76,82,0.09,-6,74.6,1.4
+2025,Finance,Edinburgh,Excel,52,14,0.05,38,13.3,38.7
+2024,Marketing,Bristol,Communication,35,88,0.17,-53,73.0,-38.0
+2025,Engineering,Edinburgh,Project Management,83,36,0.19,47,29.2,53.8
+2027,Engineering,Bristol,SQL,31,76,0.15,-45,64.6,-33.6
+2027,Finance,Edinburgh,Communication,52,55,0.08,-3,50.6,1.4
+2025,Data Science,Leeds,Python,61,32,0.13,29,27.8,33.2
+2028,Marketing,Leeds,Python,66,79,0.17,-13,65.6,0.4
+2026,HR,Edinburgh,Cloud Computing,88,46,0.11,42,40.9,47.1
+2025,Finance,Leeds,Communication,45,59,0.13,-14,51.3,-6.3
+2024,Operations,Leeds,Leadership,95,49,0.17,46,40.7,54.3
+2026,Engineering,Edinburgh,Excel,25,45,0.07,-20,41.8,-16.8
+2026,Finance,Edinburgh,Cloud Computing,24,75,0.16,-51,63.0,-39.0
+2025,Operations,Leeds,Excel,21,40,0.12,-19,35.2,-14.2
+2027,Marketing,Bristol,Excel,94,56,0.14,38,48.2,45.8
+2025,Data Science,Edinburgh,Excel,15,52,0.19,-37,42.1,-27.1
+2026,Marketing,Edinburgh,Leadership,99,12,0.07,87,11.2,87.8
+2024,Marketing,Leeds,SQL,47,52,0.14,-5,44.7,2.3
+2028,Marketing,Edinburgh,Communication,62,21,0.18,41,17.2,44.8
+2028,Data Science,Bristol,Leadership,56,62,0.11,-6,55.2,0.8
+2028,Finance,Bristol,Leadership,53,12,0.08,41,11.0,42.0
+2026,Finance,Leeds,Excel,96,32,0.06,64,30.1,65.9
+2027,Data Science,Edinburgh,Python,78,31,0.07,47,28.8,49.2
+2028,HR,Leeds,SQL,41,43,0.11,-2,38.3,2.7
+2026,Data Science,Leeds,Project Management,13,7,0.08,6,6.4,6.6
+2024,Marketing,Bristol,Python,47,6,0.11,41,5.3,41.7
+2024,Finance,Bristol,Leadership,30,95,0.08,-65,87.4,-57.4
+2026,Operations,Bristol,Excel,32,84,0.18,-52,68.9,-36.9
+2025,Marketing,Bristol,Project Management,95,68,0.11,27,60.5,34.5
+2025,HR,Leeds,SQL,35,15,0.09,20,13.6,21.4
+2028,Marketing,Bristol,Cloud Computing,83,29,0.14,54,24.9,58.1
+2028,Marketing,Edinburgh,SQL,46,40,0.16,6,33.6,12.4
+2027,Data Science,Leeds,Communication,43,87,0.15,-44,74.0,-31.0
+2028,Operations,Edinburgh,Excel,42,38,0.14,4,32.7,9.3
+2024,Marketing,Leeds,Python,48,44,0.17,4,36.5,11.5
+2024,HR,Edinburgh,Project Management,88,28,0.08,60,25.8,62.2
+2028,Operations,Bristol,Project Management,29,61,0.1,-32,54.9,-25.9
+2028,HR,Bristol,Project Management,97,91,0.09,6,82.8,14.2
+2027,Operations,Leeds,Leadership,69,16,0.17,53,13.3,55.7
+2025,Engineering,Edinburgh,Excel,20,22,0.18,-2,18.0,2.0
+2026,Marketing,Edinburgh,Project Management,48,20,0.12,28,17.6,30.4
+2027,Data Science,Leeds,Excel,30,20,0.13,10,17.4,12.6
+2028,Finance,Leeds,Cloud Computing,17,32,0.15,-15,27.2,-10.2
+2027,Finance,Edinburgh,Project Management,81,48,0.11,33,42.7,38.3
+2025,Data Science,Bristol,Excel,14,86,0.06,-72,80.8,-66.8
+2028,Operations,Leeds,Leadership,45,58,0.16,-13,48.7,-3.7
+2025,Operations,Bristol,Python,79,56,0.19,23,45.4,33.6
+2025,Marketing,Bristol,Communication,17,59,0.09,-42,53.7,-36.7
+2026,Finance,Bristol,Python,31,43,0.17,-12,35.7,-4.7
+2027,Finance,Bristol,Excel,89,25,0.2,64,20.0,69.0
+2024,Engineering,Edinburgh,Python,43,38,0.15,5,32.3,10.7
+2024,Marketing,Leeds,SQL,34,47,0.2,-13,37.6,-3.6
+2024,Marketing,Leeds,Python,94,89,0.06,5,83.7,10.3
+2027,Marketing,Leeds,Excel,99,80,0.07,19,74.4,24.6
+2025,Data Science,Leeds,Project Management,75,23,0.11,52,20.5,54.5
+2024,Finance,Edinburgh,SQL,10,47,0.18,-37,38.5,-28.5
+2028,Data Science,Bristol,Excel,33,29,0.13,4,25.2,7.8
+2026,Engineering,Bristol,Leadership,50,42,0.15,8,35.7,14.3
+2028,Operations,Bristol,Leadership,11,38,0.13,-27,33.1,-22.1
+2027,Engineering,Edinburgh,Leadership,68,81,0.07,-13,75.3,-7.3
+2024,Operations,Bristol,Project Management,54,67,0.15,-13,57.0,-2.9
+2028,Finance,Bristol,SQL,50,60,0.12,-10,52.8,-2.8
+2028,Marketing,Bristol,Excel,17,19,0.14,-2,16.3,0.7
+2026,HR,Leeds,Project Management,55,77,0.18,-22,63.1,-8.1
+2024,Engineering,Leeds,SQL,14,25,0.2,-11,20.0,-6.0
+2027,Marketing,Leeds,Python,51,78,0.17,-27,64.7,-13.7
+2024,Engineering,Bristol,Excel,12,23,0.08,-11,21.2,-9.2
+2026,Marketing,Leeds,Python,82,32,0.13,50,27.8,54.2
+2028,Operations,Leeds,Excel,36,48,0.14,-12,41.3,-5.3
+2025,Operations,Leeds,SQL,18,18,0.13,0,15.7,2.3
+2025,Data Science,Bristol,Communication,38,83,0.11,-45,73.9,-35.9
+2028,HR,Edinburgh,Leadership,86,15,0.2,71,12.0,74.0
+2026,Data Science,Edinburgh,SQL,14,9,0.07,5,8.4,5.6
+2026,Data Science,Leeds,Communication,34,37,0.08,-3,34.0,-0.0
+2027,Data Science,Leeds,Communication,99,81,0.08,18,74.5,24.5
+2028,Data Science,Bristol,Project Management,40,25,0.13,15,21.8,18.2
+2025,Marketing,Leeds,Excel,28,63,0.11,-35,56.1,-28.1
+2026,Data Science,Bristol,Leadership,12,72,0.08,-60,66.2,-54.2
+2027,Operations,Bristol,Python,23,66,0.19,-43,53.5,-30.5
+2028,Data Science,Edinburgh,Python,85,24,0.14,61,20.6,64.4
+2025,Engineering,Bristol,Excel,29,66,0.07,-37,61.4,-32.4
+2026,Data Science,Leeds,SQL,45,60,0.16,-15,50.4,-5.4
+2028,HR,Bristol,Communication,21,85,0.06,-64,79.9,-58.9
+2028,Marketing,Bristol,Leadership,52,31,0.12,21,27.3,24.7
+2024,Operations,Leeds,SQL,47,57,0.08,-10,52.4,-5.4
+2028,HR,Bristol,Project Management,38,50,0.09,-12,45.5,-7.5
+2026,Marketing,Edinburgh,Communication,66,27,0.14,39,23.2,42.8
+2026,Engineering,Leeds,Leadership,61,13,0.15,48,11.0,50.0
+2026,Engineering,Edinburgh,Leadership,31,60,0.18,-29,49.2,-18.2
+2027,Finance,Edinburgh,Excel,58,43,0.13,15,37.4,20.6
+2027,HR,Edinburgh,Communication,11,60,0.05,-49,57.0,-46.0
+2028,Marketing,Bristol,Leadership,24,59,0.11,-35,52.5,-28.5
+2025,Data Science,Bristol,Python,12,73,0.2,-61,58.4,-46.4
+2024,Finance,Leeds,Leadership,34,19,0.18,15,15.6,18.4
+2024,Operations,Leeds,Communication,35,69,0.08,-34,63.5,-28.5
+2026,Engineering,Leeds,Excel,85,87,0.2,-2,69.6,15.4
+2024,Operations,Bristol,Excel,18,43,0.08,-25,39.6,-21.6
+2025,Data Science,Edinburgh,Cloud Computing,37,43,0.09,-6,39.1,-2.1
+2026,Finance,Leeds,Excel,50,92,0.17,-42,76.4,-26.4
+2024,Marketing,Leeds,Python,75,76,0.13,-1,66.1,8.9
+2026,Marketing,Leeds,Cloud Computing,46,68,0.09,-22,61.9,-15.9
+2026,Data Science,Edinburgh,Cloud Computing,17,29,0.19,-12,23.5,-6.5
+2025,Data Science,Leeds,Communication,33,74,0.06,-41,69.6,-36.6
+2027,Engineering,Leeds,Python,73,73,0.19,0,59.1,13.9
+2026,Marketing,Edinburgh,Project Management,60,53,0.16,7,44.5,15.5
+2026,Engineering,Edinburgh,Excel,82,63,0.16,19,52.9,29.1
+2025,Finance,Bristol,Leadership,54,59,0.09,-5,53.7,0.3
+2027,Engineering,Bristol,Python,63,28,0.06,35,26.3,36.7
+2024,Operations,Edinburgh,Communication,36,44,0.19,-8,35.6,0.4
+2025,Engineering,Edinburgh,SQL,61,77,0.05,-16,73.1,-12.1
+2024,Operations,Bristol,Communication,44,25,0.12,19,22.0,22.0
+2025,Operations,Leeds,Communication,45,31,0.08,14,28.5,16.5
+2027,Marketing,Leeds,Python,59,25,0.14,34,21.5,37.5
+2026,HR,Leeds,SQL,86,57,0.19,29,46.2,39.8
+2027,Data Science,Leeds,Cloud Computing,83,91,0.11,-8,81.0,2.0
+2025,Data Science,Edinburgh,Python,28,35,0.1,-7,31.5,-3.5
+2028,Marketing,Leeds,Communication,57,88,0.2,-31,70.4,-13.4
+2025,Operations,Bristol,Communication,87,19,0.2,68,15.2,71.8
+2025,Data Science,Bristol,Excel,26,39,0.19,-13,31.6,-5.6
+2026,Operations,Bristol,Leadership,60,78,0.06,-18,73.3,-13.3
+2024,Engineering,Leeds,SQL,99,30,0.11,69,26.7,72.3
+2026,Data Science,Leeds,Cloud Computing,29,31,0.11,-2,27.6,1.4
+2026,Engineering,Bristol,Python,53,72,0.11,-19,64.1,-11.1
+2028,HR,Edinburgh,Cloud Computing,63,67,0.06,-4,63.0,0.0
+2027,Finance,Leeds,Project Management,12,41,0.09,-29,37.3,-25.3
+2026,Finance,Leeds,Leadership,63,28,0.13,35,24.4,38.6
+2028,Operations,Edinburgh,SQL,12,58,0.12,-46,51.0,-39.0
+2028,Engineering,Leeds,Communication,86,14,0.12,72,12.3,73.7
+2024,Operations,Edinburgh,Python,15,7,0.09,8,6.4,8.6
+2027,Data Science,Leeds,Project Management,22,51,0.11,-29,45.4,-23.4
+2028,HR,Bristol,Excel,61,82,0.11,-21,73.0,-12.0
+2024,Finance,Bristol,Project Management,23,51,0.18,-28,41.8,-18.8
+2024,Finance,Bristol,Project Management,57,95,0.14,-38,81.7,-24.7
+2027,HR,Bristol,Python,100,51,0.11,49,45.4,54.6
+2027,Data Science,Bristol,SQL,56,83,0.08,-27,76.4,-20.4
+2028,Engineering,Edinburgh,Project Management,63,31,0.19,32,25.1,37.9
+2025,Finance,Edinburgh,SQL,87,46,0.13,41,40.0,47.0
+2027,Finance,Leeds,Project Management,93,59,0.19,34,47.8,45.2
+2026,Engineering,Edinburgh,Communication,42,58,0.16,-16,48.7,-6.7
+2025,Engineering,Leeds,Python,75,15,0.19,60,12.2,62.8
+2024,Engineering,Leeds,Communication,100,28,0.16,72,23.5,76.5
+2024,Finance,Bristol,Cloud Computing,54,64,0.12,-10,56.3,-2.3
+2025,Data Science,Bristol,Cloud Computing,11,86,0.13,-75,74.8,-63.8
+2027,HR,Edinburgh,Project Management,93,47,0.14,46,40.4,52.6
+2027,HR,Bristol,Python,59,53,0.06,6,49.8,9.2
+2026,Operations,Bristol,Communication,31,75,0.05,-44,71.2,-40.2
+2027,HR,Edinburgh,Project Management,83,68,0.2,15,54.4,28.6
+2027,Finance,Leeds,Leadership,82,78,0.15,4,66.3,15.7
+2024,Engineering,Leeds,SQL,31,40,0.13,-9,34.8,-3.8
+2024,Finance,Leeds,Communication,15,31,0.2,-16,24.8,-9.8
+2025,HR,Bristol,Project Management,59,5,0.18,54,4.1,54.9
+2024,Data Science,Bristol,Python,59,43,0.13,16,37.4,21.6
+2025,HR,Bristol,Python,33,32,0.11,1,28.5,4.5
+2027,Data Science,Bristol,Communication,25,74,0.07,-49,68.8,-43.8
+2027,Engineering,Leeds,Communication,15,56,0.1,-41,50.4,-35.4
+2026,Operations,Bristol,Excel,79,60,0.2,19,48.0,31.0
+2025,Engineering,Leeds,Excel,92,67,0.06,25,63.0,29.0
+2025,Marketing,Bristol,Excel,68,95,0.14,-27,81.7,-13.7
+2024,Finance,Bristol,SQL,46,64,0.08,-18,58.9,-12.9
+2026,Data Science,Bristol,Project Management,92,55,0.17,37,45.6,46.4
+2025,Marketing,Leeds,Communication,52,68,0.18,-16,55.8,-3.8
+2026,Operations,Bristol,Communication,42,41,0.11,1,36.5,5.5
+2028,Finance,Bristol,Cloud Computing,19,33,0.13,-14,28.7,-9.7
+2024,Marketing,Edinburgh,Python,26,16,0.14,10,13.8,12.2
+2026,Engineering,Edinburgh,Leadership,19,59,0.08,-40,54.3,-35.3
+2027,Data Science,Bristol,Leadership,66,32,0.14,34,27.5,38.5
+2025,Marketing,Bristol,Leadership,93,61,0.13,32,53.1,39.9
+2024,Engineering,Edinburgh,Python,43,83,0.07,-40,77.2,-34.2
+2025,Marketing,Edinburgh,Cloud Computing,74,32,0.13,42,27.8,46.2
+2026,Operations,Bristol,Excel,96,40,0.08,56,36.8,59.2
+2026,Operations,Bristol,Leadership,43,95,0.14,-52,81.7,-38.7
+2025,Finance,Leeds,Project Management,99,41,0.1,58,36.9,62.1
+2026,Marketing,Leeds,Communication,23,72,0.15,-49,61.2,-38.2
+2027,Marketing,Leeds,Python,64,81,0.08,-17,74.5,-10.5
+2024,Engineering,Edinburgh,Communication,42,46,0.12,-4,40.5,1.5
+2027,HR,Bristol,Project Management,35,95,0.1,-60,85.5,-50.5
+2028,HR,Bristol,Python,89,26,0.13,63,22.6,66.4
+2024,Engineering,Edinburgh,SQL,74,34,0.19,40,27.5,46.5
+2026,Data Science,Leeds,Leadership,76,55,0.11,21,49.0,27.0
+2027,Data Science,Edinburgh,Project Management,91,9,0.14,82,7.7,83.3
+2027,Marketing,Leeds,Leadership,88,91,0.1,-3,81.9,6.1
+2028,HR,Edinburgh,Excel,74,23,0.16,51,19.3,54.7
+2026,Operations,Leeds,SQL,57,36,0.17,21,29.9,27.1
+2025,Marketing,Leeds,Leadership,29,37,0.11,-8,32.9,-3.9
+2027,Operations,Leeds,Python,15,18,0.09,-3,16.4,-1.4
+2028,Finance,Leeds,Project Management,58,15,0.18,43,12.3,45.7
+2026,Data Science,Edinburgh,Project Management,19,31,0.12,-12,27.3,-8.3
+2026,Operations,Leeds,Cloud Computing,62,29,0.17,33,24.1,37.9
+2027,Finance,Bristol,Cloud Computing,60,83,0.08,-23,76.4,-16.4
+2028,Data Science,Bristol,Project Management,57,19,0.1,38,17.1,39.9
+2024,Finance,Bristol,Communication,94,20,0.09,74,18.2,75.8
+2028,Data Science,Leeds,Leadership,91,5,0.19,86,4.1,87.0
+2028,HR,Leeds,Leadership,84,95,0.12,-11,83.6,0.4
+2026,Marketing,Leeds,Leadership,84,85,0.17,-1,70.6,13.5
+2026,HR,Leeds,Excel,15,62,0.07,-47,57.7,-42.7
+2028,Data Science,Edinburgh,SQL,51,56,0.07,-5,52.1,-1.1
+2027,Data Science,Edinburgh,SQL,32,69,0.12,-37,60.7,-28.7
+2025,Operations,Leeds,Communication,68,25,0.15,43,21.2,46.8
+2026,Engineering,Bristol,Excel,23,75,0.06,-52,70.5,-47.5
+2025,Operations,Edinburgh,Leadership,86,20,0.14,66,17.2,68.8
+2027,Data Science,Bristol,Python,31,56,0.12,-25,49.3,-18.3
+2026,Operations,Leeds,Leadership,99,17,0.17,82,14.1,84.9
+2027,Marketing,Leeds,Cloud Computing,57,24,0.1,33,21.6,35.4
+2028,Engineering,Edinburgh,SQL,91,43,0.13,48,37.4,53.6
+2025,Operations,Edinburgh,Project Management,39,20,0.09,19,18.2,20.8
+2026,Finance,Leeds,Excel,13,89,0.07,-76,82.8,-69.8
+2025,Operations,Leeds,Python,35,62,0.17,-27,51.5,-16.5
+2027,Data Science,Bristol,Project Management,64,6,0.19,58,4.9,59.1
+2028,Engineering,Edinburgh,Project Management,35,36,0.14,-1,31.0,4.0
+2026,Operations,Edinburgh,Project Management,23,60,0.08,-37,55.2,-32.2
+2024,HR,Edinburgh,Project Management,69,36,0.17,33,29.9,39.1
+2025,Engineering,Edinburgh,Excel,58,62,0.16,-4,52.1,5.9
+2027,Engineering,Leeds,Leadership,71,16,0.09,55,14.6,56.4
+2028,Finance,Edinburgh,SQL,13,48,0.19,-35,38.9,-25.9
+2025,Engineering,Leeds,Leadership,41,9,0.08,32,8.3,32.7
+2028,HR,Edinburgh,Leadership,70,81,0.07,-11,75.3,-5.3
+2024,Operations,Bristol,Excel,45,22,0.12,23,19.4,25.6
+2025,Engineering,Edinburgh,Cloud Computing,34,92,0.15,-58,78.2,-44.2
+2028,HR,Leeds,Cloud Computing,94,49,0.11,45,43.6,50.4
+2026,Data Science,Bristol,Project Management,69,49,0.19,20,39.7,29.3
+2028,Operations,Leeds,Python,54,14,0.07,40,13.0,41.0
+2027,Operations,Leeds,Communication,96,31,0.07,65,28.8,67.2
+2025,Finance,Bristol,Project Management,64,92,0.14,-28,79.1,-15.1
+2024,Engineering,Bristol,Project Management,46,90,0.06,-44,84.6,-38.6
+2024,Marketing,Edinburgh,Cloud Computing,46,92,0.1,-46,82.8,-36.8
+2024,Operations,Edinburgh,Python,67,49,0.17,18,40.7,26.3
+2027,Marketing,Bristol,Project Management,53,44,0.12,9,38.7,14.3
+2027,Marketing,Bristol,Communication,70,66,0.14,4,56.8,13.2
+2026,Engineering,Bristol,Leadership,100,20,0.13,80,17.4,82.6
+2024,HR,Leeds,Leadership,70,44,0.14,26,37.8,32.2
+2028,Data Science,Leeds,SQL,54,83,0.12,-29,73.0,-19.0
+2028,Engineering,Leeds,SQL,12,48,0.14,-36,41.3,-29.3
+2024,HR,Leeds,SQL,13,47,0.15,-34,39.9,-26.9
+2027,Data Science,Bristol,Project Management,38,82,0.1,-44,73.8,-35.8
+2028,HR,Edinburgh,SQL,82,76,0.07,6,70.7,11.3
+2025,HR,Leeds,Communication,62,76,0.17,-14,63.1,-1.1
+2026,Engineering,Bristol,Excel,89,75,0.06,14,70.5,18.5
+2026,HR,Leeds,SQL,90,93,0.13,-3,80.9,9.1
+2026,Engineering,Bristol,Excel,91,49,0.09,42,44.6,46.4
+2025,Finance,Edinburgh,SQL,55,69,0.18,-14,56.6,-1.6
+2026,Finance,Leeds,Communication,97,67,0.05,30,63.6,33.4
+2024,Marketing,Bristol,Project Management,98,61,0.1,37,54.9,43.1
+2026,Engineering,Edinburgh,SQL,41,5,0.11,36,4.4,36.6
+2027,Finance,Bristol,Project Management,46,95,0.1,-49,85.5,-39.5
+2027,HR,Bristol,Communication,96,23,0.1,73,20.7,75.3
+2027,HR,Bristol,Project Management,70,15,0.13,55,13.0,57.0
+2027,Finance,Bristol,SQL,72,22,0.12,50,19.4,52.6
+2027,HR,Edinburgh,Communication,48,78,0.1,-30,70.2,-22.2
+2027,HR,Bristol,Cloud Computing,87,89,0.07,-2,82.8,4.2
+2024,Operations,Bristol,Python,94,35,0.06,59,32.9,61.1
+2026,Data Science,Bristol,SQL,30,11,0.13,19,9.6,20.4
+2026,Operations,Leeds,Communication,21,7,0.12,14,6.2,14.8
+2025,HR,Leeds,Communication,71,50,0.06,21,47.0,24.0
+2028,Engineering,Leeds,SQL,100,38,0.15,62,32.3,67.7
+2025,Finance,Edinburgh,Cloud Computing,49,18,0.16,31,15.1,33.9
+2028,Finance,Edinburgh,Excel,43,45,0.2,-2,36.0,7.0
+2026,Operations,Bristol,Communication,57,56,0.07,1,52.1,4.9
+2028,Engineering,Edinburgh,Leadership,15,65,0.08,-50,59.8,-44.8
+2028,Marketing,Bristol,Leadership,66,22,0.1,44,19.8,46.2
+2028,Engineering,Leeds,Leadership,76,21,0.17,55,17.4,58.6
+2024,Operations,Bristol,Project Management,66,48,0.06,18,45.1,20.9
+2028,Data Science,Bristol,Communication,64,7,0.19,57,5.7,58.3
+2026,Engineering,Leeds,Cloud Computing,67,43,0.15,24,36.6,30.4
+2028,Operations,Edinburgh,Project Management,81,49,0.12,32,43.1,37.9
+2024,Engineering,Edinburgh,Project Management,26,94,0.07,-68,87.4,-61.4
+2024,Engineering,Leeds,Excel,86,76,0.06,10,71.4,14.6
+2025,Operations,Bristol,Python,80,75,0.1,5,67.5,12.5
+2027,Finance,Bristol,Excel,39,60,0.12,-21,52.8,-13.8
+2025,Engineering,Leeds,Leadership,62,29,0.18,33,23.8,38.2
+2025,Engineering,Edinburgh,Python,32,31,0.17,1,25.7,6.3
+2024,Operations,Leeds,Communication,39,62,0.09,-23,56.4,-17.4
+2026,Finance,Leeds,Project Management,90,82,0.06,8,77.1,12.9
+2024,Operations,Bristol,SQL,87,13,0.1,74,11.7,75.3
+2025,Engineering,Leeds,SQL,23,91,0.06,-68,85.5,-62.5
+2026,Engineering,Leeds,SQL,82,7,0.15,75,6.0,76.0
+2028,Data Science,Edinburgh,Project Management,15,64,0.06,-49,60.2,-45.2
+2027,Operations,Leeds,Cloud Computing,64,27,0.17,37,22.4,41.6
+2025,HR,Edinburgh,Project Management,89,68,0.07,21,63.2,25.8
+2026,Operations,Leeds,Leadership,66,29,0.14,37,24.9,41.1
+2028,Finance,Bristol,Leadership,95,92,0.18,3,75.4,19.6
+2027,Marketing,Edinburgh,Leadership,56,18,0.16,38,15.1,40.9
+2025,Finance,Bristol,Python,25,20,0.09,5,18.2,6.8
+2027,Finance,Leeds,Excel,38,5,0.06,33,4.7,33.3
+2027,Engineering,Leeds,Cloud Computing,27,36,0.16,-9,30.2,-3.2
+2025,Engineering,Edinburgh,Python,27,71,0.05,-44,67.4,-40.4
+2026,Marketing,Leeds,Communication,66,74,0.13,-8,64.4,1.6
+2028,Finance,Leeds,SQL,31,56,0.16,-25,47.0,-16.0
+2025,Data Science,Leeds,Project Management,82,86,0.14,-4,74.0,8.0
+2027,Data Science,Edinburgh,Leadership,28,82,0.13,-54,71.3,-43.3
+2027,Finance,Edinburgh,Communication,63,29,0.12,34,25.5,37.5
+2027,Data Science,Edinburgh,SQL,29,81,0.08,-52,74.5,-45.5
+2025,Operations,Bristol,Leadership,85,58,0.14,27,49.9,35.1
+2027,Finance,Edinburgh,Excel,30,49,0.1,-19,44.1,-14.1
+2025,Marketing,Bristol,Cloud Computing,24,30,0.13,-6,26.1,-2.1
+2027,HR,Leeds,Excel,94,8,0.15,86,6.8,87.2
+2026,Marketing,Leeds,Leadership,91,60,0.12,31,52.8,38.2
+2025,HR,Bristol,Excel,50,28,0.06,22,26.3,23.7
+2028,Engineering,Leeds,SQL,28,13,0.09,15,11.8,16.2
+2026,Marketing,Bristol,SQL,32,71,0.08,-39,65.3,-33.3
+2028,Operations,Leeds,SQL,17,27,0.17,-10,22.4,-5.4
+2028,Finance,Bristol,Communication,13,36,0.05,-23,34.2,-21.2
+2026,Engineering,Edinburgh,Cloud Computing,31,55,0.08,-24,50.6,-19.6
+2027,Finance,Bristol,Excel,75,72,0.19,3,58.3,16.7
+2024,HR,Bristol,Communication,73,88,0.14,-15,75.7,-2.7
+2025,Engineering,Edinburgh,SQL,72,37,0.19,35,30.0,42.0
+2025,Operations,Bristol,Cloud Computing,44,74,0.11,-30,65.9,-21.9
+2025,Marketing,Edinburgh,Python,40,37,0.06,3,34.8,5.2
+2026,Operations,Leeds,Project Management,94,69,0.07,25,64.2,29.8
+2027,Marketing,Bristol,Project Management,72,14,0.08,58,12.9,59.1
+2024,Operations,Bristol,SQL,28,57,0.15,-29,48.4,-20.4
+2026,Engineering,Leeds,Communication,97,65,0.17,32,54.0,43.1
+2026,HR,Leeds,Project Management,26,85,0.15,-59,72.2,-46.2
+2027,Engineering,Leeds,Communication,17,10,0.07,7,9.3,7.7
+2025,Engineering,Bristol,Python,80,16,0.08,64,14.7,65.3
+2025,Marketing,Edinburgh,Leadership,59,16,0.1,43,14.4,44.6
+2027,Engineering,Leeds,Python,40,46,0.18,-6,37.7,2.3
+2027,Marketing,Edinburgh,Excel,76,76,0.19,0,61.6,14.4
+2027,Data Science,Bristol,Project Management,34,87,0.07,-53,80.9,-46.9
+2025,Marketing,Edinburgh,Communication,13,13,0.18,0,10.7,2.3
+2025,Marketing,Leeds,Leadership,20,69,0.16,-49,58.0,-38.0
+2024,Engineering,Bristol,Leadership,15,69,0.16,-54,58.0,-43.0
+2026,HR,Edinburgh,Python,53,6,0.19,47,4.9,48.1
+2024,HR,Leeds,Project Management,12,83,0.09,-71,75.5,-63.5
+2028,Operations,Bristol,Leadership,32,63,0.13,-31,54.8,-22.8
+2025,Finance,Bristol,Communication,12,34,0.14,-22,29.2,-17.2
+2025,Marketing,Bristol,Leadership,27,66,0.19,-39,53.5,-26.5
+2027,Data Science,Leeds,Communication,51,78,0.07,-27,72.5,-21.5
+2027,Marketing,Leeds,Project Management,36,61,0.2,-25,48.8,-12.8
+2027,Operations,Bristol,Python,54,5,0.14,49,4.3,49.7
+2025,Data Science,Bristol,SQL,34,69,0.14,-35,59.3,-25.3
+2026,Operations,Edinburgh,Cloud Computing,49,15,0.19,34,12.2,36.8
+2024,HR,Bristol,Excel,13,35,0.13,-22,30.4,-17.4
+2026,HR,Leeds,Project Management,23,81,0.08,-58,74.5,-51.5
+2026,Engineering,Leeds,Communication,67,32,0.08,35,29.4,37.6
+2027,Engineering,Edinburgh,Python,66,85,0.1,-19,76.5,-10.5
+2025,Operations,Edinburgh,Excel,67,8,0.19,59,6.5,60.5
+2028,Data Science,Leeds,Communication,91,65,0.12,26,57.2,33.8
+2027,Marketing,Leeds,Cloud Computing,66,67,0.06,-1,63.0,3.0
+2028,Finance,Leeds,Project Management,27,30,0.1,-3,27.0,0.0
+2025,Operations,Edinburgh,SQL,15,89,0.15,-74,75.6,-60.6
+2027,HR,Edinburgh,Leadership,53,27,0.08,26,24.8,28.2
+2028,Operations,Bristol,Leadership,28,87,0.19,-59,70.5,-42.5
+2025,HR,Bristol,SQL,55,26,0.09,29,23.7,31.3
+2027,Engineering,Leeds,Communication,49,25,0.16,24,21.0,28.0
+2028,Marketing,Edinburgh,Python,81,58,0.18,23,47.6,33.4
+2024,HR,Bristol,SQL,54,83,0.15,-29,70.6,-16.5
+2024,Marketing,Bristol,Project Management,14,20,0.06,-6,18.8,-4.8
+2025,Engineering,Leeds,SQL,39,91,0.05,-52,86.4,-47.4
+2028,Data Science,Bristol,Communication,82,81,0.15,1,68.8,13.2
+2025,HR,Edinburgh,Python,70,37,0.19,33,30.0,40.0
+2028,HR,Leeds,Communication,71,92,0.2,-21,73.6,-2.6
+2024,Finance,Leeds,Communication,97,18,0.2,79,14.4,82.6
+2028,Finance,Edinburgh,Project Management,86,88,0.09,-2,80.1,5.9
+2028,Data Science,Edinburgh,Excel,76,87,0.11,-11,77.4,-1.4
+2024,HR,Bristol,Cloud Computing,88,74,0.16,14,62.2,25.8
+2025,Finance,Leeds,Python,80,87,0.15,-7,74.0,6.0
+2026,Marketing,Leeds,Cloud Computing,16,76,0.16,-60,63.8,-47.8
+2024,Data Science,Edinburgh,Cloud Computing,74,17,0.12,57,15.0,59.0
+2025,Marketing,Bristol,Leadership,78,62,0.19,16,50.2,27.8
+2028,Operations,Edinburgh,SQL,83,87,0.15,-4,74.0,9.0
+2024,Marketing,Bristol,Cloud Computing,16,12,0.14,4,10.3,5.7
+2025,Finance,Bristol,Communication,60,77,0.09,-17,70.1,-10.1
+2028,Operations,Leeds,Cloud Computing,28,12,0.18,16,9.8,18.2
+2025,Finance,Bristol,Python,92,56,0.06,36,52.6,39.4
+2027,Engineering,Bristol,Project Management,100,45,0.19,55,36.4,63.6
+2028,Data Science,Bristol,Python,57,34,0.2,23,27.2,29.8
+2024,Data Science,Bristol,Excel,31,73,0.11,-42,65.0,-34.0
+2028,HR,Leeds,Communication,18,24,0.2,-6,19.2,-1.2
+2026,Marketing,Edinburgh,Project Management,100,10,0.17,90,8.3,91.7
+2025,Engineering,Leeds,Leadership,13,22,0.07,-9,20.5,-7.5
+2028,Engineering,Leeds,Leadership,34,73,0.09,-39,66.4,-32.4
+2025,Finance,Bristol,Cloud Computing,27,51,0.12,-24,44.9,-17.9
+2025,Engineering,Edinburgh,Communication,78,35,0.07,43,32.6,45.4
+2024,Engineering,Bristol,Excel,29,66,0.19,-37,53.5,-24.5
+2026,Engineering,Leeds,Leadership,26,94,0.11,-68,83.7,-57.7
+2028,Finance,Edinburgh,Project Management,74,94,0.08,-20,86.5,-12.5
+2024,Finance,Edinburgh,Excel,96,38,0.06,58,35.7,60.3
+2026,Marketing,Bristol,SQL,50,74,0.19,-24,59.9,-9.9
+2026,Engineering,Edinburgh,Project Management,40,48,0.11,-8,42.7,-2.7
+2025,HR,Bristol,Excel,88,15,0.12,73,13.2,74.8
+2024,Marketing,Leeds,Communication,23,75,0.11,-52,66.8,-43.8
+2028,Engineering,Bristol,Leadership,64,43,0.11,21,38.3,25.7
+2026,Marketing,Bristol,SQL,96,94,0.13,2,81.8,14.2
+2025,Data Science,Bristol,Project Management,40,95,0.19,-55,77.0,-37.0
+2027,Marketing,Edinburgh,Excel,91,63,0.17,28,52.3,38.7
+2028,Data Science,Edinburgh,Python,27,18,0.17,9,14.9,12.1
+2026,Data Science,Bristol,Communication,83,51,0.09,32,46.4,36.6
+2025,Data Science,Leeds,SQL,66,12,0.16,54,10.1,55.9
+2024,Finance,Bristol,Project Management,99,29,0.17,70,24.1,74.9
+2028,Engineering,Bristol,Excel,15,22,0.12,-7,19.4,-4.4
+2025,HR,Leeds,Python,22,46,0.1,-24,41.4,-19.4
+2025,HR,Leeds,Python,96,81,0.14,15,69.7,26.3
+2025,Operations,Edinburgh,Leadership,72,17,0.19,55,13.8,58.2
+2028,HR,Leeds,Python,34,15,0.14,19,12.9,21.1
+2027,Engineering,Bristol,Project Management,73,36,0.14,37,31.0,42.0
+2028,Finance,Bristol,Project Management,72,34,0.11,38,30.3,41.7
+2025,Finance,Edinburgh,Cloud Computing,61,15,0.07,46,14.0,47.0
+2024,HR,Bristol,Leadership,58,31,0.08,27,28.5,29.5
+2026,Engineering,Edinburgh,Leadership,93,49,0.08,44,45.1,47.9
+2025,Engineering,Bristol,Project Management,19,50,0.19,-31,40.5,-21.5
+2026,Operations,Edinburgh,Project Management,44,89,0.2,-45,71.2,-27.2
+2027,Finance,Bristol,Cloud Computing,78,53,0.1,25,47.7,30.3
+2025,Finance,Bristol,Python,37,92,0.07,-55,85.6,-48.6
+2026,Finance,Bristol,Communication,30,77,0.11,-47,68.5,-38.5
+2026,Data Science,Bristol,SQL,38,28,0.17,10,23.2,14.8
+2025,Finance,Edinburgh,Excel,59,25,0.08,34,23.0,36.0
+2028,Operations,Edinburgh,Excel,47,32,0.1,15,28.8,18.2
+2024,Operations,Leeds,Leadership,27,25,0.09,2,22.8,4.2
+2024,Marketing,Leeds,Leadership,90,95,0.07,-5,88.4,1.7
+2025,HR,Bristol,Leadership,90,16,0.2,74,12.8,77.2
+2025,HR,Bristol,Excel,38,86,0.18,-48,70.5,-32.5
+2024,Finance,Bristol,Communication,91,35,0.11,56,31.2,59.8
+2024,Engineering,Edinburgh,Project Management,74,93,0.1,-19,83.7,-9.7
+2025,Finance,Bristol,Python,37,63,0.14,-26,54.2,-17.2
+2024,Engineering,Bristol,Leadership,46,84,0.06,-38,79.0,-33.0
+2027,Data Science,Edinburgh,Leadership,45,68,0.2,-23,54.4,-9.4
+2025,Marketing,Leeds,SQL,74,81,0.06,-7,76.1,-2.1
+2025,Marketing,Leeds,Excel,22,94,0.1,-72,84.6,-62.6
+2024,Finance,Edinburgh,Communication,66,15,0.17,51,12.4,53.6
+2028,Engineering,Edinburgh,Leadership,65,66,0.19,-1,53.5,11.5
+2027,Marketing,Bristol,Excel,89,36,0.12,53,31.7,57.3
+2026,Finance,Bristol,Python,31,87,0.07,-56,80.9,-49.9
+2027,Operations,Edinburgh,SQL,21,77,0.09,-56,70.1,-49.1
+2026,Marketing,Bristol,Leadership,33,32,0.08,1,29.4,3.6
+2024,HR,Edinburgh,Communication,59,88,0.16,-29,73.9,-14.9
+2027,HR,Bristol,SQL,61,54,0.12,7,47.5,13.5
+2024,HR,Leeds,SQL,60,87,0.18,-27,71.3,-11.3
+2027,Marketing,Bristol,Communication,64,25,0.09,39,22.8,41.2
+2027,Engineering,Leeds,Leadership,17,90,0.14,-73,77.4,-60.4
+2026,Engineering,Bristol,Python,97,82,0.11,15,73.0,24.0
+2027,Marketing,Edinburgh,SQL,89,95,0.18,-6,77.9,11.1
+2024,Finance,Bristol,Cloud Computing,80,63,0.15,17,53.6,26.4
+2024,Data Science,Bristol,Excel,36,13,0.12,23,11.4,24.6
+2027,Engineering,Bristol,Excel,38,79,0.19,-41,64.0,-26.0
+2025,Marketing,Leeds,Python,42,52,0.06,-10,48.9,-6.9
+2027,Engineering,Bristol,Python,27,74,0.11,-47,65.9,-38.9
+2024,HR,Edinburgh,Cloud Computing,70,41,0.18,29,33.6,36.4
+2027,Finance,Edinburgh,Communication,89,24,0.19,65,19.4,69.6
+2027,Marketing,Edinburgh,Python,22,89,0.08,-67,81.9,-59.9
+2028,Engineering,Bristol,Communication,67,85,0.06,-18,79.9,-12.9
+2026,Data Science,Bristol,Communication,26,40,0.14,-14,34.4,-8.4
+2027,Finance,Bristol,Cloud Computing,28,29,0.11,-1,25.8,2.2
+2028,Data Science,Bristol,SQL,94,9,0.18,85,7.4,86.6
+2025,Marketing,Leeds,Project Management,68,90,0.19,-22,72.9,-4.9
+2028,Marketing,Leeds,Project Management,98,80,0.09,18,72.8,25.2
+2026,Finance,Edinburgh,Cloud Computing,33,48,0.1,-15,43.2,-10.2
+2027,Marketing,Bristol,Leadership,53,57,0.12,-4,50.2,2.8
+2028,Operations,Bristol,Communication,66,52,0.07,14,48.4,17.6
+2028,HR,Leeds,Cloud Computing,74,92,0.15,-18,78.2,-4.2
+2027,Marketing,Edinburgh,Communication,28,74,0.11,-46,65.9,-37.9
+2026,Finance,Bristol,Project Management,95,30,0.18,65,24.6,70.4
+2024,Marketing,Leeds,Communication,51,81,0.1,-30,72.9,-21.9
+2025,Engineering,Leeds,Excel,89,70,0.09,19,63.7,25.3
+2026,HR,Bristol,Leadership,87,16,0.12,71,14.1,72.9
+2026,Finance,Bristol,SQL,100,11,0.16,89,9.2,90.8
+2028,Data Science,Leeds,Cloud Computing,32,12,0.08,20,11.0,21.0
+2024,Operations,Leeds,SQL,65,47,0.12,18,41.4,23.6
+2024,Finance,Leeds,Leadership,74,80,0.08,-6,73.6,0.4
+2024,Marketing,Bristol,Excel,34,32,0.13,2,27.8,6.2
+2027,Operations,Bristol,Project Management,21,91,0.15,-70,77.4,-56.4
+2027,Finance,Bristol,SQL,15,68,0.15,-53,57.8,-42.8
+2024,Operations,Edinburgh,Communication,39,70,0.12,-31,61.6,-22.6
+2026,HR,Leeds,Leadership,40,87,0.19,-47,70.5,-30.5
+2027,Finance,Edinburgh,Communication,91,29,0.19,62,23.5,67.5
+2028,HR,Leeds,Communication,85,31,0.2,54,24.8,60.2
+2024,Data Science,Edinburgh,Project Management,11,10,0.15,1,8.5,2.5
+2024,HR,Bristol,Cloud Computing,29,95,0.08,-66,87.4,-58.4
+2026,Marketing,Edinburgh,Excel,63,46,0.17,17,38.2,24.8
+2028,HR,Bristol,Project Management,21,75,0.19,-54,60.8,-39.8
+2028,Engineering,Bristol,Python,98,87,0.1,11,78.3,19.7
+2028,Finance,Bristol,Python,19,89,0.13,-70,77.4,-58.4
+2028,HR,Bristol,Leadership,28,77,0.15,-49,65.4,-37.4
+2026,HR,Bristol,SQL,73,13,0.1,60,11.7,61.3
+2026,Operations,Leeds,Leadership,77,42,0.18,35,34.4,42.6
+2028,Engineering,Edinburgh,Leadership,58,78,0.17,-20,64.7,-6.7
+2025,Marketing,Leeds,Leadership,59,72,0.07,-13,67.0,-8.0
+2028,HR,Edinburgh,Leadership,34,26,0.13,8,22.6,11.4
+2028,Data Science,Bristol,SQL,16,45,0.09,-29,41.0,-25.0
+2028,Finance,Leeds,Cloud Computing,87,12,0.18,75,9.8,77.2
+2024,Engineering,Edinburgh,Python,61,88,0.09,-27,80.1,-19.1
+2024,Data Science,Edinburgh,Cloud Computing,16,72,0.09,-56,65.5,-49.5
+2027,Marketing,Leeds,Cloud Computing,11,10,0.14,1,8.6,2.4
+2028,Data Science,Bristol,Project Management,13,13,0.17,0,10.8,2.2
+2025,Data Science,Bristol,Leadership,69,36,0.18,33,29.5,39.5
+2024,Data Science,Edinburgh,SQL,85,13,0.16,72,10.9,74.1
+2027,Data Science,Edinburgh,Communication,28,71,0.18,-43,58.2,-30.2
+2028,Engineering,Edinburgh,Cloud Computing,32,12,0.11,20,10.7,21.3
+2028,HR,Leeds,Communication,89,48,0.12,41,42.2,46.8
+2028,Engineering,Bristol,Cloud Computing,42,25,0.2,17,20.0,22.0
+2024,Finance,Bristol,Excel,62,69,0.17,-7,57.3,4.7
+2027,Finance,Edinburgh,Project Management,78,35,0.14,43,30.1,47.9
+2025,Data Science,Bristol,Project Management,66,26,0.11,40,23.1,42.9
+2028,Data Science,Leeds,Excel,97,35,0.11,62,31.2,65.8
+2028,HR,Leeds,Leadership,11,20,0.19,-9,16.2,-5.2
+2026,Data Science,Bristol,SQL,67,83,0.14,-16,71.4,-4.4
+2027,Finance,Edinburgh,Python,65,52,0.18,13,42.6,22.4
+2027,Finance,Edinburgh,Communication,69,90,0.13,-21,78.3,-9.3
+2024,HR,Leeds,Excel,63,15,0.18,48,12.3,50.7
+2025,Marketing,Bristol,Excel,14,49,0.18,-35,40.2,-26.2
+2025,Finance,Bristol,Cloud Computing,33,52,0.19,-19,42.1,-9.1
+2027,Data Science,Edinburgh,Python,15,67,0.11,-52,59.6,-44.6
+2028,Data Science,Leeds,SQL,33,11,0.05,22,10.4,22.6
+2025,Marketing,Edinburgh,Leadership,37,10,0.12,27,8.8,28.2
+2025,Operations,Leeds,SQL,64,75,0.09,-11,68.2,-4.2
+2024,Data Science,Edinburgh,Python,83,31,0.18,52,25.4,57.6
+2027,Marketing,Edinburgh,Project Management,100,84,0.06,16,79.0,21.0
+2025,HR,Edinburgh,SQL,51,13,0.11,38,11.6,39.4
+2027,Operations,Bristol,Cloud Computing,91,19,0.1,72,17.1,73.9
+2025,HR,Bristol,Cloud Computing,37,77,0.05,-40,73.1,-36.1
+2024,Data Science,Edinburgh,SQL,35,67,0.14,-32,57.6,-22.6
+2026,Engineering,Edinburgh,Project Management,50,13,0.13,37,11.3,38.7
+2028,Operations,Leeds,Project Management,67,45,0.15,22,38.2,28.8
+2024,Marketing,Edinburgh,Excel,48,18,0.13,30,15.7,32.3
+2026,Operations,Edinburgh,Cloud Computing,20,86,0.15,-66,73.1,-53.1
+2024,Data Science,Leeds,Communication,45,77,0.17,-32,63.9,-18.9
+2025,HR,Bristol,Excel,95,80,0.18,15,65.6,29.4
+2026,Data Science,Edinburgh,Cloud Computing,68,65,0.05,3,61.8,6.2
+2027,Engineering,Edinburgh,SQL,16,8,0.13,8,7.0,9.0
+2028,Engineering,Bristol,Leadership,13,37,0.18,-24,30.3,-17.3
+2028,Operations,Edinburgh,Leadership,87,28,0.07,59,26.0,61.0
+2025,Data Science,Leeds,Communication,65,82,0.09,-17,74.6,-9.6
+2025,Marketing,Bristol,Python,83,70,0.18,13,57.4,25.6
+2025,Data Science,Leeds,Python,95,27,0.15,68,23.0,72.0
+2026,Engineering,Edinburgh,Cloud Computing,59,46,0.19,13,37.3,21.7
+2027,Finance,Leeds,Python,58,94,0.13,-36,81.8,-23.8
+2024,Marketing,Bristol,Python,41,5,0.09,36,4.6,36.4
+2027,Marketing,Bristol,Python,69,35,0.15,34,29.8,39.2
+2027,Finance,Leeds,Python,70,86,0.11,-16,76.5,-6.5
+2028,Marketing,Bristol,Communication,11,26,0.09,-15,23.7,-12.7
+2026,Operations,Leeds,Project Management,38,76,0.15,-38,64.6,-26.6
+2026,Operations,Edinburgh,Excel,79,12,0.07,67,11.2,67.8
+2027,Finance,Edinburgh,Project Management,61,23,0.15,38,19.6,41.4
+2025,Engineering,Bristol,Cloud Computing,19,52,0.15,-33,44.2,-25.2
+2027,Marketing,Bristol,Cloud Computing,25,80,0.2,-55,64.0,-39.0
+2028,Engineering,Leeds,Cloud Computing,43,89,0.08,-46,81.9,-38.9
+2027,Operations,Edinburgh,Communication,28,95,0.19,-67,77.0,-49.0
+2025,Engineering,Bristol,SQL,41,48,0.18,-7,39.4,1.6
+2026,Operations,Bristol,Cloud Computing,38,13,0.12,25,11.4,26.6
+2026,Data Science,Edinburgh,Cloud Computing,12,20,0.07,-8,18.6,-6.6
+2027,Marketing,Edinburgh,Excel,78,44,0.09,34,40.0,38.0
+2027,HR,Leeds,Cloud Computing,72,32,0.13,40,27.8,44.2
+2027,Finance,Leeds,Communication,33,92,0.11,-59,81.9,-48.9
+2028,Engineering,Edinburgh,Project Management,39,43,0.1,-4,38.7,0.3
+2026,Engineering,Edinburgh,SQL,38,73,0.19,-35,59.1,-21.1
+2025,Finance,Bristol,Leadership,82,64,0.1,18,57.6,24.4
+2026,Finance,Edinburgh,Leadership,39,7,0.08,32,6.4,32.6
+2025,Engineering,Edinburgh,Communication,14,65,0.13,-51,56.6,-42.6
+2025,Data Science,Leeds,Cloud Computing,52,78,0.07,-26,72.5,-20.5
+2028,Marketing,Bristol,Project Management,91,27,0.18,64,22.1,68.9
+2026,Finance,Leeds,Project Management,88,33,0.18,55,27.1,60.9
+2027,HR,Leeds,Python,80,65,0.09,15,59.2,20.8
+2024,HR,Leeds,Cloud Computing,99,76,0.06,23,71.4,27.6
+2028,HR,Bristol,SQL,98,74,0.19,24,59.9,38.1
+2026,Finance,Leeds,Leadership,14,16,0.09,-2,14.6,-0.6
+2026,Operations,Bristol,Project Management,14,45,0.15,-31,38.2,-24.2
+2025,Finance,Leeds,Project Management,12,34,0.07,-22,31.6,-19.6
+2025,Operations,Leeds,Leadership,93,17,0.14,76,14.6,78.4
+2027,Engineering,Edinburgh,Cloud Computing,100,82,0.14,18,70.5,29.5
+2027,Engineering,Bristol,Project Management,10,64,0.05,-54,60.8,-50.8
+2026,HR,Leeds,Cloud Computing,60,45,0.14,15,38.7,21.3
+2024,Operations,Bristol,Excel,11,35,0.16,-24,29.4,-18.4
+2027,Marketing,Leeds,Excel,67,9,0.06,58,8.5,58.5
+2027,HR,Leeds,Project Management,46,53,0.09,-7,48.2,-2.2
+2028,Engineering,Leeds,Python,21,33,0.1,-12,29.7,-8.7
+2025,HR,Edinburgh,SQL,20,13,0.15,7,11.0,9.0
+2026,Marketing,Bristol,Excel,54,65,0.07,-11,60.4,-6.4
+2024,Data Science,Edinburgh,Python,35,9,0.1,26,8.1,26.9
+2024,Finance,Bristol,Leadership,38,36,0.16,2,30.2,7.8
+2026,Finance,Bristol,Communication,77,45,0.15,32,38.2,38.8
+2024,Finance,Leeds,Cloud Computing,14,41,0.14,-27,35.3,-21.3
+2025,Data Science,Edinburgh,Project Management,19,82,0.08,-63,75.4,-56.4
+2024,Finance,Leeds,Python,28,33,0.2,-5,26.4,1.6
+2028,Data Science,Leeds,Python,14,39,0.16,-25,32.8,-18.8
+2025,Marketing,Bristol,Project Management,80,74,0.11,6,65.9,14.1
+2025,Finance,Leeds,Communication,13,19,0.05,-6,18.0,-5.1
+2028,Data Science,Leeds,Excel,55,86,0.09,-31,78.3,-23.3
+2026,Data Science,Bristol,Leadership,21,67,0.15,-46,57.0,-35.9
+2025,Engineering,Edinburgh,Cloud Computing,18,73,0.09,-55,66.4,-48.4
+2027,Data Science,Bristol,Project Management,33,26,0.14,7,22.4,10.6
+2024,Marketing,Leeds,SQL,10,52,0.15,-42,44.2,-34.2
+2028,HR,Bristol,Project Management,30,70,0.07,-40,65.1,-35.1
+2027,HR,Bristol,Python,93,39,0.07,54,36.3,56.7
+2025,HR,Bristol,SQL,39,11,0.18,28,9.0,30.0
+2024,Finance,Edinburgh,Leadership,76,25,0.17,51,20.8,55.2
+2027,Marketing,Edinburgh,Leadership,40,34,0.08,6,31.3,8.7
+2027,Engineering,Edinburgh,Python,61,87,0.19,-26,70.5,-9.5
+2025,Data Science,Edinburgh,SQL,92,84,0.15,8,71.4,20.6
+2024,Operations,Bristol,SQL,88,33,0.12,55,29.0,59.0
+2028,Finance,Bristol,Project Management,86,57,0.09,29,51.9,34.1
+2027,Operations,Bristol,Project Management,57,39,0.15,18,33.2,23.8
+2024,Marketing,Edinburgh,Communication,85,15,0.12,70,13.2,71.8
+2027,HR,Bristol,SQL,53,68,0.17,-15,56.4,-3.4
+2024,Data Science,Edinburgh,Cloud Computing,95,90,0.09,5,81.9,13.1
+2026,Data Science,Bristol,Communication,17,74,0.16,-57,62.2,-45.2
+2027,Engineering,Leeds,Project Management,63,79,0.12,-16,69.5,-6.5
+2025,Data Science,Leeds,SQL,89,88,0.08,1,81.0,8.0
+2028,Data Science,Edinburgh,SQL,49,70,0.18,-21,57.4,-8.4
+2026,Marketing,Leeds,Leadership,59,90,0.1,-31,81.0,-22.0
+2028,Data Science,Leeds,Excel,18,48,0.13,-30,41.8,-23.8
+2025,Data Science,Edinburgh,Leadership,53,46,0.14,7,39.6,13.4
+2026,Marketing,Edinburgh,Excel,23,59,0.05,-36,56.0,-33.0
+2028,Finance,Edinburgh,Communication,64,37,0.18,27,30.3,33.7
+2024,HR,Bristol,Cloud Computing,64,62,0.11,2,55.2,8.8
+2024,HR,Edinburgh,SQL,95,62,0.12,33,54.6,40.4
+2025,Data Science,Bristol,Excel,87,66,0.14,21,56.8,30.2
+2026,Marketing,Edinburgh,Communication,27,7,0.06,20,6.6,20.4
+2028,Marketing,Leeds,Excel,12,50,0.17,-38,41.5,-29.5
+2025,HR,Leeds,Excel,61,81,0.17,-20,67.2,-6.2
+2026,Marketing,Edinburgh,Python,27,40,0.16,-13,33.6,-6.6
+2027,Engineering,Bristol,Python,41,48,0.11,-7,42.7,-1.7
+2028,Data Science,Leeds,SQL,76,66,0.17,10,54.8,21.2
+2028,Marketing,Leeds,Python,78,79,0.05,-1,75.0,3.0
+2025,Operations,Leeds,Leadership,44,33,0.12,11,29.0,15.0
+2027,Finance,Bristol,Project Management,38,53,0.18,-15,43.5,-5.5
+2027,Marketing,Edinburgh,Python,28,42,0.07,-14,39.1,-11.1
+2026,Finance,Leeds,SQL,77,29,0.11,48,25.8,51.2
+2025,Finance,Edinburgh,SQL,39,21,0.15,18,17.8,21.2
+2025,HR,Leeds,Communication,68,59,0.14,9,50.7,17.3
+2026,Operations,Leeds,Leadership,30,42,0.06,-12,39.5,-9.5
+2027,HR,Leeds,Excel,46,21,0.08,25,19.3,26.7
+2027,Engineering,Edinburgh,Project Management,20,67,0.08,-47,61.6,-41.6
+2028,Operations,Bristol,Project Management,71,41,0.15,30,34.8,36.2
+2024,Marketing,Bristol,Project Management,52,31,0.19,21,25.1,26.9
+2026,Finance,Leeds,SQL,24,33,0.14,-9,28.4,-4.4
+2025,Marketing,Leeds,Project Management,82,63,0.13,19,54.8,27.2
+2028,Engineering,Edinburgh,Leadership,28,68,0.17,-40,56.4,-28.4
+2024,Operations,Bristol,Python,68,54,0.18,14,44.3,23.7
+2027,Finance,Bristol,Excel,78,32,0.09,46,29.1,48.9
+2026,Operations,Bristol,Python,26,38,0.05,-12,36.1,-10.1
+2026,Data Science,Bristol,SQL,55,69,0.12,-14,60.7,-5.7
+2025,Data Science,Leeds,SQL,68,23,0.11,45,20.5,47.5
+2024,Operations,Bristol,Project Management,79,42,0.17,37,34.9,44.1
+2025,HR,Bristol,Communication,79,41,0.08,38,37.7,41.3
+2025,HR,Leeds,Leadership,95,8,0.11,87,7.1,87.9
+2026,Data Science,Bristol,SQL,72,78,0.14,-6,67.1,4.9
+2024,Engineering,Bristol,Python,16,11,0.16,5,9.2,6.8
+2024,Engineering,Bristol,Cloud Computing,19,8,0.1,11,7.2,11.8
+2024,Engineering,Edinburgh,Python,76,14,0.1,62,12.6,63.4
+2024,HR,Leeds,Project Management,75,34,0.16,41,28.6,46.4
+2028,Data Science,Edinburgh,Communication,83,49,0.14,34,42.1,40.9
+2024,Finance,Bristol,Project Management,46,67,0.2,-21,53.6,-7.6
+2028,HR,Edinburgh,Python,55,31,0.09,24,28.2,26.8
+2027,Finance,Bristol,SQL,55,25,0.14,30,21.5,33.5
+2028,Finance,Bristol,Excel,75,26,0.2,49,20.8,54.2
+2024,Marketing,Leeds,SQL,49,72,0.19,-23,58.3,-9.3
+2024,Finance,Leeds,Communication,70,56,0.1,14,50.4,19.6
+2024,Marketing,Edinburgh,Excel,28,58,0.05,-30,55.1,-27.1
+2026,Operations,Edinburgh,Excel,84,71,0.1,13,63.9,20.1
+2024,HR,Leeds,Project Management,31,30,0.12,1,26.4,4.6
+2027,Data Science,Edinburgh,Excel,64,91,0.09,-27,82.8,-18.8
+2024,Data Science,Bristol,Cloud Computing,16,95,0.18,-79,77.9,-61.9
+2025,Operations,Edinburgh,Excel,28,15,0.19,13,12.2,15.8
+2028,Data Science,Edinburgh,Cloud Computing,86,18,0.16,68,15.1,70.9
+2025,Finance,Leeds,Leadership,100,34,0.13,66,29.6,70.4
+2026,HR,Leeds,Project Management,100,18,0.06,82,16.9,83.1
+2024,Data Science,Leeds,Leadership,79,55,0.08,24,50.6,28.4
+2026,Data Science,Edinburgh,Excel,36,72,0.19,-36,58.3,-22.3
+2027,Finance,Edinburgh,SQL,36,31,0.17,5,25.7,10.3
+2028,Operations,Leeds,Project Management,21,92,0.12,-71,81.0,-60.0
+2024,Engineering,Bristol,Leadership,88,86,0.13,2,74.8,13.2
+2028,Finance,Bristol,Communication,45,24,0.1,21,21.6,23.4
+2026,HR,Leeds,Project Management,60,78,0.13,-18,67.9,-7.9
+2026,Operations,Edinburgh,SQL,40,68,0.09,-28,61.9,-21.9
+2024,Operations,Edinburgh,Communication,16,43,0.15,-27,36.6,-20.5
+2026,Engineering,Edinburgh,Cloud Computing,46,40,0.06,6,37.6,8.4
+2026,Engineering,Leeds,Cloud Computing,65,74,0.13,-9,64.4,0.6
+2024,Marketing,Leeds,Communication,54,89,0.18,-35,73.0,-19.0
+2024,Engineering,Leeds,Project Management,38,55,0.1,-17,49.5,-11.5
+2024,HR,Leeds,Communication,20,54,0.16,-34,45.4,-25.4
+2028,HR,Edinburgh,SQL,56,11,0.15,45,9.4,46.6
+2025,Marketing,Edinburgh,Leadership,28,95,0.11,-67,84.6,-56.6
+2024,Marketing,Edinburgh,Cloud Computing,20,18,0.17,2,14.9,5.1
+2027,Data Science,Edinburgh,Project Management,42,36,0.12,6,31.7,10.3
+2026,Data Science,Bristol,Project Management,23,80,0.12,-57,70.4,-47.4
+2024,Data Science,Bristol,Python,46,57,0.11,-11,50.7,-4.7
+2028,Operations,Bristol,Cloud Computing,33,74,0.16,-41,62.2,-29.2
+2025,Data Science,Edinburgh,Communication,100,81,0.17,19,67.2,32.8
+2028,Finance,Leeds,Excel,39,14,0.12,25,12.3,26.7
+2025,Data Science,Leeds,Communication,79,65,0.18,14,53.3,25.7
+2025,Data Science,Bristol,Python,62,79,0.18,-17,64.8,-2.8
+2027,HR,Bristol,Cloud Computing,27,94,0.12,-67,82.7,-55.7
+2024,Operations,Bristol,SQL,29,55,0.05,-26,52.2,-23.2
+2027,Finance,Edinburgh,Excel,97,34,0.16,63,28.6,68.4
+2025,HR,Leeds,Excel,78,37,0.14,41,31.8,46.2
+2026,Engineering,Bristol,SQL,89,66,0.13,23,57.4,31.6
+2028,Engineering,Edinburgh,Cloud Computing,74,61,0.07,13,56.7,17.3
+2024,HR,Leeds,Project Management,84,24,0.18,60,19.7,64.3
+2028,Marketing,Bristol,SQL,85,45,0.07,40,41.8,43.2
+2024,HR,Leeds,Cloud Computing,42,11,0.07,31,10.2,31.8
+2028,HR,Bristol,Excel,19,9,0.19,10,7.3,11.7
+2028,HR,Edinburgh,Communication,16,72,0.19,-56,58.3,-42.3
+2025,Operations,Edinburgh,SQL,34,80,0.18,-46,65.6,-31.6
+2027,Engineering,Edinburgh,Communication,84,78,0.2,6,62.4,21.6
+2028,Engineering,Leeds,Communication,24,19,0.13,5,16.5,7.5
+2024,Engineering,Edinburgh,Python,48,22,0.19,26,17.8,30.2
+2028,HR,Bristol,Leadership,65,28,0.06,37,26.3,38.7
+2024,Data Science,Bristol,Project Management,98,71,0.14,27,61.1,36.9
+2026,HR,Edinburgh,Python,83,5,0.18,78,4.1,78.9
+2026,Operations,Bristol,Python,52,73,0.05,-21,69.4,-17.3
+2024,Engineering,Bristol,Project Management,100,76,0.17,24,63.1,36.9
+2027,Data Science,Bristol,Cloud Computing,87,76,0.06,11,71.4,15.6
+2026,Operations,Bristol,Excel,19,73,0.09,-54,66.4,-47.4
+2024,Engineering,Bristol,SQL,99,29,0.19,70,23.5,75.5
+2025,Finance,Bristol,Python,22,68,0.09,-46,61.9,-39.9
+2028,Data Science,Bristol,Python,34,57,0.18,-23,46.7,-12.7
+2024,Operations,Bristol,Leadership,21,43,0.16,-22,36.1,-15.1
+2024,Marketing,Bristol,Python,93,73,0.14,20,62.8,30.2
+2025,Engineering,Edinburgh,Project Management,21,24,0.18,-3,19.7,1.3
+2025,HR,Bristol,Cloud Computing,72,31,0.07,41,28.8,43.2
+2028,Data Science,Bristol,Communication,39,91,0.05,-52,86.4,-47.4
+2028,Operations,Edinburgh,Cloud Computing,58,34,0.1,24,30.6,27.4
+2024,Marketing,Leeds,Excel,82,57,0.17,25,47.3,34.7
+2027,Marketing,Bristol,Project Management,59,15,0.07,44,14.0,45.0
+2027,Finance,Leeds,Cloud Computing,59,50,0.17,9,41.5,17.5
+2027,Data Science,Bristol,Leadership,44,67,0.09,-23,61.0,-17.0
+2028,Marketing,Bristol,Project Management,88,92,0.06,-4,86.5,1.5
+2025,Data Science,Edinburgh,Python,97,26,0.16,71,21.8,75.2
+2027,Operations,Bristol,Leadership,36,24,0.14,12,20.6,15.4
+2024,HR,Edinburgh,Python,14,93,0.17,-79,77.2,-63.2
+2026,Finance,Edinburgh,Cloud Computing,90,95,0.08,-5,87.4,2.6
+2024,HR,Leeds,Leadership,60,11,0.19,49,8.9,51.1
+2028,Marketing,Leeds,Cloud Computing,28,23,0.07,5,21.4,6.6
+2028,Data Science,Edinburgh,SQL,34,89,0.11,-55,79.2,-45.2
+2024,HR,Leeds,Excel,26,44,0.11,-18,39.2,-13.2
+2026,Marketing,Leeds,Project Management,93,75,0.16,18,63.0,30.0
+2028,Finance,Edinburgh,Project Management,78,9,0.13,69,7.8,70.2
+2024,Data Science,Bristol,SQL,33,13,0.12,20,11.4,21.6
+2027,Finance,Leeds,Communication,49,9,0.16,40,7.6,41.4
+2025,Marketing,Leeds,Leadership,14,65,0.06,-51,61.1,-47.1
+2024,Operations,Edinburgh,SQL,53,9,0.15,44,7.6,45.4
+2025,HR,Bristol,Cloud Computing,88,38,0.11,50,33.8,54.2
+2025,Engineering,Edinburgh,Cloud Computing,55,94,0.07,-39,87.4,-32.4
+2025,HR,Leeds,Cloud Computing,52,85,0.14,-33,73.1,-21.1
+2027,Data Science,Leeds,Cloud Computing,25,76,0.06,-51,71.4,-46.4
+2027,HR,Leeds,SQL,83,60,0.1,23,54.0,29.0
+2024,Data Science,Edinburgh,SQL,35,38,0.06,-3,35.7,-0.7
+2024,Operations,Bristol,Cloud Computing,93,64,0.16,29,53.8,39.2
+2024,Operations,Leeds,Excel,47,69,0.08,-22,63.5,-16.5
+2025,Operations,Leeds,Python,60,65,0.12,-5,57.2,2.8
+2028,Finance,Bristol,Excel,64,16,0.16,48,13.4,50.6
+2028,Data Science,Bristol,SQL,79,62,0.1,17,55.8,23.2
+2028,Marketing,Bristol,Project Management,65,42,0.17,23,34.9,30.1
+2027,Marketing,Bristol,Communication,29,38,0.11,-9,33.8,-4.8
+2027,Data Science,Edinburgh,Excel,73,87,0.14,-14,74.8,-1.8
+2026,Engineering,Edinburgh,Communication,92,57,0.09,35,51.9,40.1
+2025,Data Science,Edinburgh,Leadership,55,84,0.17,-29,69.7,-14.7
+2028,Marketing,Bristol,Leadership,33,63,0.08,-30,58.0,-25.0
+2027,Data Science,Edinburgh,Python,20,75,0.18,-55,61.5,-41.5
+2024,Finance,Edinburgh,Project Management,73,15,0.07,58,14.0,59.0
+2028,Engineering,Bristol,SQL,64,21,0.08,43,19.3,44.7
+2024,HR,Bristol,Communication,80,60,0.14,20,51.6,28.4
+2025,Marketing,Edinburgh,Communication,75,80,0.1,-5,72.0,3.0
+2026,HR,Leeds,Project Management,26,84,0.06,-58,79.0,-53.0
+2028,Engineering,Leeds,SQL,48,81,0.14,-33,69.7,-21.7
+2027,HR,Edinburgh,Communication,18,45,0.19,-27,36.4,-18.5
+2027,Engineering,Bristol,Communication,84,45,0.14,39,38.7,45.3
+2024,Marketing,Bristol,Communication,57,82,0.11,-25,73.0,-16.0
+2025,Marketing,Bristol,Excel,95,78,0.16,17,65.5,29.5
+2024,Finance,Leeds,Communication,52,58,0.17,-6,48.1,3.9
+2026,Engineering,Leeds,Excel,50,73,0.09,-23,66.4,-16.4
+2028,Finance,Bristol,SQL,72,34,0.19,38,27.5,44.5
+2025,HR,Leeds,Python,52,78,0.15,-26,66.3,-14.3
+2028,Data Science,Leeds,Leadership,35,38,0.12,-3,33.4,1.6
+2028,Engineering,Bristol,Project Management,46,40,0.14,6,34.4,11.6
+2024,Marketing,Bristol,Python,98,85,0.13,13,74.0,24.0
+2026,Marketing,Leeds,SQL,27,29,0.11,-2,25.8,1.2
+2028,HR,Bristol,Excel,37,36,0.12,1,31.7,5.3
+2025,HR,Bristol,Cloud Computing,27,31,0.17,-4,25.7,1.3
+2025,Marketing,Edinburgh,Communication,53,88,0.08,-35,81.0,-28.0
+2027,Engineering,Edinburgh,Cloud Computing,99,32,0.05,67,30.4,68.6
+2026,Operations,Edinburgh,Communication,42,44,0.19,-2,35.6,6.4
+2027,HR,Bristol,Cloud Computing,35,41,0.14,-6,35.3,-0.3
+2025,Data Science,Edinburgh,SQL,70,79,0.08,-9,72.7,-2.7
+2026,Marketing,Edinburgh,SQL,17,84,0.07,-67,78.1,-61.1
+2027,Marketing,Leeds,Python,98,28,0.16,70,23.5,74.5
+2028,Marketing,Bristol,Python,21,10,0.15,11,8.5,12.5
+2024,HR,Leeds,Excel,51,73,0.07,-22,67.9,-16.9
+2024,Data Science,Edinburgh,Python,47,20,0.1,27,18.0,29.0
+2026,HR,Bristol,Leadership,71,87,0.08,-16,80.0,-9.0
+2026,Engineering,Leeds,Communication,40,40,0.12,0,35.2,4.8
+2028,Operations,Edinburgh,Python,70,46,0.15,24,39.1,30.9
+2028,Finance,Leeds,Communication,75,18,0.11,57,16.0,59.0
+2025,Data Science,Edinburgh,Python,32,40,0.16,-8,33.6,-1.6
+2028,Data Science,Leeds,Leadership,16,68,0.16,-52,57.1,-41.1
+2028,Engineering,Edinburgh,Communication,12,50,0.12,-38,44.0,-32.0
+2028,HR,Bristol,Cloud Computing,93,61,0.09,32,55.5,37.5
+2028,Data Science,Edinburgh,Cloud Computing,65,23,0.12,42,20.2,44.8
+2024,Marketing,Bristol,Communication,37,61,0.16,-24,51.2,-14.2
+2027,Marketing,Bristol,Leadership,45,49,0.13,-4,42.6,2.4
+2027,Engineering,Edinburgh,Cloud Computing,47,78,0.06,-31,73.3,-26.3
+2025,Finance,Edinburgh,Communication,12,43,0.09,-31,39.1,-27.1
+2024,Finance,Leeds,Excel,33,40,0.11,-7,35.6,-2.6
+2025,Data Science,Bristol,Python,60,59,0.14,1,50.7,9.3
+2024,Operations,Bristol,Python,12,29,0.16,-17,24.4,-12.4
+2024,Data Science,Edinburgh,Excel,89,84,0.08,5,77.3,11.7
+2026,Operations,Bristol,Excel,57,56,0.18,1,45.9,11.1
+2027,Data Science,Leeds,Project Management,19,37,0.14,-18,31.8,-12.8
+2025,Engineering,Edinburgh,Project Management,39,93,0.08,-54,85.6,-46.6
+2028,HR,Edinburgh,Python,64,80,0.08,-16,73.6,-9.6
+2025,Data Science,Edinburgh,Cloud Computing,72,85,0.09,-13,77.4,-5.4
+2024,Finance,Leeds,Python,37,75,0.16,-38,63.0,-26.0
+2025,HR,Bristol,SQL,77,65,0.06,12,61.1,15.9
+2027,Operations,Edinburgh,Leadership,49,6,0.09,43,5.5,43.5
+2026,HR,Edinburgh,Communication,87,39,0.19,48,31.6,55.4
+2025,Operations,Bristol,Communication,45,50,0.08,-5,46.0,-1.0
+2027,Marketing,Leeds,Excel,14,91,0.12,-77,80.1,-66.1
+2028,Finance,Edinburgh,Project Management,10,53,0.16,-43,44.5,-34.5
+2024,Operations,Leeds,Python,54,79,0.17,-25,65.6,-11.6
+2028,Marketing,Leeds,Excel,81,90,0.14,-9,77.4,3.6
+2027,Data Science,Leeds,Excel,30,70,0.08,-40,64.4,-34.4
+2027,HR,Edinburgh,Project Management,37,21,0.12,16,18.5,18.5
+2026,Operations,Bristol,SQL,13,30,0.13,-17,26.1,-13.1
+2028,HR,Edinburgh,Leadership,43,18,0.11,25,16.0,27.0
+2028,Marketing,Leeds,Cloud Computing,25,34,0.11,-9,30.3,-5.3
+2025,Data Science,Edinburgh,Project Management,75,67,0.09,8,61.0,14.0
+2026,HR,Leeds,SQL,24,12,0.11,12,10.7,13.3
+2027,Marketing,Bristol,Leadership,20,8,0.2,12,6.4,13.6
+2026,Engineering,Edinburgh,SQL,87,80,0.08,7,73.6,13.4
+2024,HR,Bristol,Excel,26,31,0.07,-5,28.8,-2.8
+2024,HR,Leeds,Excel,51,66,0.08,-15,60.7,-9.7
+2024,Data Science,Leeds,Python,88,87,0.15,1,74.0,14.0
+2024,Marketing,Bristol,SQL,64,48,0.17,16,39.8,24.2
+2025,Marketing,Leeds,Project Management,41,90,0.15,-49,76.5,-35.5
+2028,HR,Leeds,Python,70,37,0.07,33,34.4,35.6
+2025,Marketing,Leeds,Communication,95,80,0.14,15,68.8,26.2
+2025,Engineering,Bristol,Leadership,91,81,0.13,10,70.5,20.5
+2025,Finance,Bristol,SQL,59,44,0.09,15,40.0,19.0
+2025,Data Science,Bristol,Cloud Computing,83,87,0.12,-4,76.6,6.4
+2024,Marketing,Edinburgh,Leadership,25,39,0.09,-14,35.5,-10.5
+2028,HR,Edinburgh,Cloud Computing,80,50,0.12,30,44.0,36.0
+2024,Engineering,Edinburgh,Leadership,82,52,0.11,30,46.3,35.7
+2026,Engineering,Edinburgh,SQL,30,55,0.19,-25,44.6,-14.6
+2026,Operations,Bristol,SQL,33,52,0.14,-19,44.7,-11.7
+2028,Engineering,Bristol,Excel,89,60,0.14,29,51.6,37.4
+2024,Operations,Edinburgh,Excel,99,5,0.14,94,4.3,94.7
+2024,HR,Bristol,Leadership,29,73,0.07,-44,67.9,-38.9
+2028,Data Science,Edinburgh,Project Management,73,60,0.08,13,55.2,17.8
+2027,HR,Leeds,Excel,59,93,0.17,-34,77.2,-18.2
+2027,Marketing,Leeds,Cloud Computing,26,81,0.19,-55,65.6,-39.6
+2026,HR,Edinburgh,Leadership,72,18,0.15,54,15.3,56.7
+2026,Data Science,Leeds,SQL,81,10,0.11,71,8.9,72.1
+2028,Finance,Leeds,Project Management,30,58,0.16,-28,48.7,-18.7
+2025,Operations,Edinburgh,Python,80,34,0.09,46,30.9,49.1
+2025,HR,Edinburgh,Cloud Computing,37,88,0.13,-51,76.6,-39.6
+2027,Finance,Bristol,Communication,77,67,0.16,10,56.3,20.7
+2024,Engineering,Leeds,Cloud Computing,58,8,0.05,50,7.6,50.4
+2025,Engineering,Leeds,Python,52,57,0.07,-5,53.0,-1.0
+2027,HR,Leeds,SQL,41,69,0.09,-28,62.8,-21.8
+2025,Engineering,Bristol,Communication,54,16,0.1,38,14.4,39.6
+2027,HR,Bristol,Cloud Computing,92,77,0.16,15,64.7,27.3
+2025,Operations,Bristol,Project Management,33,15,0.05,18,14.2,18.8
+2028,Operations,Leeds,SQL,53,55,0.11,-2,49.0,4.0
+2025,Operations,Bristol,Leadership,36,61,0.14,-25,52.5,-16.5
+2025,Data Science,Leeds,Excel,25,36,0.06,-11,33.8,-8.8
+2026,Engineering,Edinburgh,Excel,62,8,0.15,54,6.8,55.2
+2025,Finance,Edinburgh,Excel,16,23,0.09,-7,20.9,-4.9
+2024,Finance,Bristol,SQL,57,79,0.18,-22,64.8,-7.8
+2025,Operations,Edinburgh,Project Management,64,39,0.13,25,33.9,30.1
+2026,Operations,Edinburgh,Project Management,28,94,0.16,-66,79.0,-51.0
+2026,Data Science,Leeds,Leadership,62,55,0.15,7,46.8,15.2
+2028,Operations,Leeds,Project Management,71,49,0.12,22,43.1,27.9
+2027,HR,Leeds,Project Management,31,53,0.17,-22,44.0,-13.0
+2026,Marketing,Leeds,Python,21,67,0.19,-46,54.3,-33.3
+2025,Marketing,Bristol,Project Management,64,64,0.14,0,55.0,9.0
